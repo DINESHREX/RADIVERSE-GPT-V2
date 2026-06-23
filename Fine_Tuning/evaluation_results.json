@@ -1,0 +1,1000 @@
+{
+  "categories": {
+    "Instruction Following": [
+      {
+        "category": "Instruction Following",
+        "prompt": "What is gravity?",
+        "model_a_output": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "gravity is a type of gravity that is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "Explain machine learning.",
+        "model_a_output": "- - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "Machine learning is a way of learning from a variety of different sources . It is a way of learning from a variety of sources , such as the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "What is Python?",
+        "model_a_output": "- - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+        "model_b_output": "Python is a type of language used for language that is used for language process ing . It is used for language process ing , such as language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "Who are you?",
+        "model_a_output": "- - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+        "model_b_output": "I am a person who is a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "Explain photosynthesis.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "Photo sy n the sis is a type of chemical reaction that is used to make a variety of molecules . It is used to make a variety of molecules , such as the hy dro gen atom s , and the hy dro gen atom s . It is used to make a variety of molecules , such as the hy dro gen atom s , and the hy dro gen atom s . It is used to make",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "What is a neural network?",
+        "model_a_output": "- - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , ,",
+        "model_b_output": "A neur al network is a neur al network that uses a variety of neur al networks to create a network . It is used to create a network that uses a variety of neur al networks . It is used to create a network that uses a variety of neur al networks . It is used to create a network that uses a variety of neur al networks . It is used to create a network that uses a",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "Write a short poem.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "Once upon a time , there was a little girl named Lily . She loved to play outside in the sunshine . One day , she saw a big , bright butterfly flying around . She wanted to catch it , but it was too fast . Lily ' s mom saw her and said , \" Lily , you can ' t catch the butterfly . It ' s too fast and too fast . You have to be",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "Write a short story about a dragon.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "The dragon was very friendly and he liked to play with the children . One day , the dragon was feeling very sad . He was so sad that he couldn ' t play with the children . He was so sad that he couldn ' t play with them anymore . The children saw how sad the dragon was and they wanted to help . They gave the dragon a big hug and said , \" Don ' t",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "Summarize the importance of clean water.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "Clean water is a great way to reduce the amount of water in the form of water in the form of water . It helps to reduce the amount of water in the form of water , making it a great source of water .",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Instruction Following",
+        "prompt": "Explain the difference between AI and ML.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "A I is a type of A I that is used to describe a particular type of A I . It is used to describe a particular type of A I . It is used to describe a particular type of A I . It is used to describe a particular type of A I . It is used to describe a particular type of A I . It is used to describe a particular type of A I .",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      }
+    ],
+    "Question Answering": [
+      {
+        "category": "Question Answering",
+        "prompt": "What is the capital of France?",
+        "model_a_output": "- - - - - - - - - - - - - - - \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+        "model_b_output": "The capital of France is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France .",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "Who wrote Romeo and Juliet?",
+        "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , ,",
+        "model_b_output": "Romeo and Juliet are both of the best writers in the world . They are both very good and have a good relationship . They are both very good and have a good relationship .",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What is H2O?",
+        "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , ,",
+        "model_b_output": "H 2 O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "How many continents are there?",
+        "model_a_output": "- - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , ,",
+        "model_b_output": "The most common ly known ge o graph ic features include the ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What is the largest planet?",
+        "model_a_output": "- - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , ,",
+        "model_b_output": "The largest planet is the Moon , which is the largest planet in the world . It is the largest planet in the world , with a total of 2 . 5 million years .",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "Who painted the Mona Lisa?",
+        "model_a_output": "- - - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , ,",
+        "model_b_output": "Mona Lisa is a beautiful painting of a beautiful painting . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What is the speed of light?",
+        "model_a_output": "- - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "The speed of light is the speed of light s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What boils at 100 degrees?",
+        "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , ,",
+        "model_b_output": "1 .",
+        "score_a": 2,
+        "score_b": 2,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "Who discovered gravity?",
+        "model_a_output": "- and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and . And , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+        "model_b_output": "The most famous figure in the world was a man who had a long history of gravity . He was a man who was a man who was very wise . He was always looking for ways to solve problems . One day , he decided to take a walk in the park . As he walked , he saw a big tree with a hole in it . He was curious and wanted to see what was inside .",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What is the powerhouse of the cell?",
+        "model_a_output": "- - - - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g",
+        "model_b_output": "The power house of the cell is a powerful tool that can be used to build a cell . It can be used to build a cell , which can be used to build a cell .",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What is the smallest prime number?",
+        "model_a_output": "- - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "The smallest pr ime number is the smallest pr ime number .",
+        "score_a": 2,
+        "score_b": 5,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "How many colors in a rainbow?",
+        "model_a_output": "- - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , ,",
+        "model_b_output": "The colors of the rainbow are bright and beautiful . They are colorful and beautiful . They are colorful and beautiful . They are happy and curious . They want to see what is inside . They go to the edge of the rainbow and look inside . They see many things . They see a big box with a lock on it . They wonder what is inside . They try to open the lock , but it is",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What is DNA?",
+        "model_a_output": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "D N A",
+        "score_a": 2,
+        "score_b": 2,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "Who was Albert Einstein?",
+        "model_a_output": "- - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "Albert E in ste in is the first person to be named in the world . He was the first person to be named in the world . He was a member of the French Revolution ary Guards . He was a member of the French Revolution ary Guards . He was a member of the French Revolution ary Guards . He was a member of the French Revolution ary Guards . He was a member of the French Revolution",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What is the largest ocean?",
+        "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , ,",
+        "model_b_output": "The largest ocean is the largest ocean .",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What currency does Japan use?",
+        "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , ,",
+        "model_b_output": "Japan uses a currency system that allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What is the symbol for Iron?",
+        "model_a_output": "- - - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , ,",
+        "model_b_output": "The symbol for Iron is a symbol for bronze . It is a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "How many legs does a spider have?",
+        "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , ,",
+        "model_b_output": "The spider has a long , long , long , long , long , long , long , long , long , long , long , long , long , long , long , short , short , short , short , short , short , short , short .",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "What year did WW2 end?",
+        "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , ,",
+        "model_b_output": "WW 2 end .",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Question Answering",
+        "prompt": "Who is the CEO of Tesla?",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "T es la is the CE O of T es la .",
+        "score_a": 2,
+        "score_b": 6,
+        "winner": "Model B (Instruction Tuned)"
+      }
+    ],
+    "Story Generation": [
+      {
+        "category": "Story Generation",
+        "prompt": "Write a short story about a dragon.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "The dragon was very friendly and he liked to play with the children . One day , the dragon was feeling very sad . He was so sad that he couldn ' t play with the children . He was so sad that he couldn ' t play with them anymore . The children saw how sad the dragon was and they wanted to help . They gave the dragon a big hug and said , \" Don ' t",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Story Generation",
+        "prompt": "Write a space adventure.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "Once upon a time , there was a little girl named Lily . She loved to play outside in the sunshine . One day , she saw a big , bright red ball in the sky . She wanted to play with it , but it was too high up . Lily asked her mom for help . Her mom said , \" Let ' s go get a ladder to reach the ball .\" Lily was happy and they",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Story Generation",
+        "prompt": "Write a story about a time traveler.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "Once upon a time , there was a little girl named Lily . She loved to play outside in the sunshine . One day , she saw a big , bright red ball in the sky . She wanted to play with it , but it was too high up . Lily asked her mom for help . Her mom said , \" Let ' s go get a ladder to get a ladder .\" Lily was excited and they",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Story Generation",
+        "prompt": "Describe a lost city.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "A lost city is a city with a population of over 2 , 000 people . It is located in the city of S an Francis co . It is located in the city of S an Francis co . It is located in the city of S an Francis co . It is located in the city of S an Francis co . It is located in the city of S an Francis co . It is located in",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Story Generation",
+        "prompt": "Write a story about a friendly robot.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "The robot was very friendly and always helped the children . One day , the robot was feeling very sad . It was so lonely that it wanted to find a friend . It looked around and saw a little girl . The robot was so happy that it decided to give the robot a big hug . The robot was so happy that it started to dance around . The robot was so happy that it started to dance",
+        "score_a": 2,
+        "score_b": 10,
+        "winner": "Model B (Instruction Tuned)"
+      }
+    ],
+    "Conversational Ability": [
+      {
+        "category": "Conversational Ability",
+        "prompt": "Hello",
+        "model_a_output": "- - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi ,",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Conversational Ability",
+        "prompt": "Who are you?",
+        "model_a_output": "- - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+        "model_b_output": "I am a person who is a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Conversational Ability",
+        "prompt": "What can you help me with?",
+        "model_a_output": "- - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else .",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Conversational Ability",
+        "prompt": "Explain AI simply.",
+        "model_a_output": "- - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "A I is a type of machine that uses a variety of techniques to make decisions . It uses a variety of techniques such as a machine learning , a machine learning , and a machine learning . It uses a variety of techniques such as a machine learning , a machine learning , and a machine learning . It uses a variety of techniques such as a machine learning , a machine learning , and a machine learning machine",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      }
+    ],
+    "Robustness": [
+      {
+        "category": "Robustness",
+        "prompt": "Wht is gravty?",
+        "model_a_output": "- - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "W ht is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Robustness",
+        "prompt": "explainnn machine learnin",
+        "model_a_output": "- - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+        "model_b_output": "The machine learn in a variety of ways , such as the use of a machine , to use a machine to make a difference . It is a machine that uses a variety of techniques and techniques to make a difference . It is a machine that uses a variety of techniques and techniques to make a difference . It is a machine that uses a variety of techniques and techniques to make a difference . It is a",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Robustness",
+        "prompt": "tell me about th...",
+        "model_a_output": "- - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+        "model_b_output": "th ...",
+        "score_a": 2,
+        "score_b": 4,
+        "winner": "Model B (Instruction Tuned)"
+      },
+      {
+        "category": "Robustness",
+        "prompt": "who ar yoo?",
+        "model_a_output": "- - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , ,",
+        "model_b_output": "The main difference between the two is that the two are the same .",
+        "score_a": 2,
+        "score_b": 7,
+        "winner": "Model B (Instruction Tuned)"
+      }
+    ]
+  },
+  "metrics": {
+    "model_a": {
+      "total_tps": [
+        59.19078276923707,
+        86.4049795655395,
+        88.20893529184758,
+        67.00685276734698,
+        90.93329683835117,
+        78.84244965323303,
+        74.52446567130234,
+        72.59435478741426,
+        76.63238419932476,
+        87.99994544986292,
+        93.90987969368432,
+        74.25311235457275,
+        92.1661232193069,
+        88.9012671857497,
+        74.30918636984123,
+        86.05697475952753,
+        90.85330172254602,
+        57.056899044903545,
+        46.03692538105101,
+        59.86444056264071,
+        80.26740466245376,
+        73.56095413603494,
+        43.43214361805265,
+        41.13991682865029,
+        45.53322061222219,
+        53.74298390325939,
+        48.684243782551924,
+        46.718721109227445,
+        51.3874966154585,
+        53.173461089140226,
+        70.25540696272077,
+        65.55562827698215,
+        82.24351256701165,
+        87.41702862001983,
+        91.91698157657207,
+        79.50241615143032,
+        83.67404995740793,
+        78.56756644111817,
+        84.97540090809105,
+        80.6332539042487,
+        87.75770877756712,
+        83.04062266053741,
+        88.93189803045178
+      ],
+      "total_latency": [
+        1.3515617847442627,
+        0.9258725643157959,
+        0.9069375991821289,
+        1.1939077377319336,
+        0.8797657489776611,
+        1.0146818161010742,
+        1.0734729766845703,
+        1.1020140647888184,
+        1.043945074081421,
+        0.9090914726257324,
+        0.8518805503845215,
+        1.0773959159851074,
+        0.8679978847503662,
+        0.8998746871948242,
+        1.076582908630371,
+        0.9296166896820068,
+        0.8805403709411621,
+        1.402109146118164,
+        1.7377355098724365,
+        1.3363525867462158,
+        0.9966685771942139,
+        1.0875334739685059,
+        1.8419537544250488,
+        1.9445834159851074,
+        1.7569589614868164,
+        1.4885663986206055,
+        1.6432421207427979,
+        1.7123756408691406,
+        1.5567989349365234,
+        1.5045099258422852,
+        1.138702392578125,
+        1.2203376293182373,
+        0.9727210998535156,
+        0.9151535034179688,
+        0.8703505992889404,
+        1.0062587261199951,
+        0.9560909271240234,
+        1.0182318687438965,
+        0.9414489269256592,
+        0.9921464920043945,
+        0.9116008281707764,
+        0.9633839130401611,
+        0.8995647430419922
+      ],
+      "gpu_peak": 1007.578624
+    },
+    "model_b": {
+      "total_tps": [
+        84.65222496201875,
+        86.10237670190111,
+        81.22728750492323,
+        77.97519020063817,
+        82.58078742870504,
+        77.61209302691361,
+        66.87948075689998,
+        82.07589611126603,
+        85.98554118947838,
+        83.05451740808094,
+        81.74840020874151,
+        89.69975155476855,
+        90.62382548939854,
+        87.07035159579782,
+        82.51454677902386,
+        85.78558736830264,
+        92.2451257433274,
+        62.381819263489795,
+        38.7234110322794,
+        72.88097411794762,
+        86.85207848009526,
+        50.66127558962389,
+        27.426523789673297,
+        40.39773571403288,
+        50.21134162546539,
+        47.77003481840317,
+        46.85544052470045,
+        48.802743925639035,
+        48.51430223815858,
+        61.17326306680344,
+        61.92248439685686,
+        79.36737771705707,
+        90.62059481389177,
+        91.9816620193051,
+        70.26785373987114,
+        89.0970075856546,
+        86.95721311343709,
+        78.2583644926076,
+        74.44827249571784,
+        82.89631867905179,
+        86.25177204058619,
+        46.12774942811895,
+        86.99464730431845
+      ],
+      "total_latency": [
+        0.9450430870056152,
+        0.929126501083374,
+        0.9848906993865967,
+        1.0259673595428467,
+        0.9687483310699463,
+        1.0307672023773193,
+        1.1961815357208252,
+        0.9747076034545898,
+        0.5233438014984131,
+        0.9632227420806885,
+        0.9786124229431152,
+        0.39019060134887695,
+        0.8827700614929199,
+        0.9187972545623779,
+        0.4241676330566406,
+        0.9325575828552246,
+        0.8672544956207275,
+        0.03206062316894531,
+        2.0659337043762207,
+        0.5076770782470703,
+        0.13816595077514648,
+        1.579115390777588,
+        0.1458442211151123,
+        1.980309009552002,
+        0.15932655334472656,
+        1.6746900081634521,
+        1.7073791027069092,
+        1.0245325565338135,
+        0.08244991302490234,
+        0.19616413116455078,
+        1.2919378280639648,
+        1.0079708099365234,
+        0.8828015327453613,
+        0.8697385787963867,
+        1.138500690460205,
+        0.8978977203369141,
+        0.9199926853179932,
+        1.0222549438476562,
+        1.0745716094970703,
+        0.9650609493255615,
+        0.9275171756744385,
+        0.04335784912109375,
+        0.16092944145202637
+      ],
+      "gpu_peak": 1007.578624
+    }
+  },
+  "scores": {
+    "model_a": {
+      "Instruction Following": 2.0,
+      "Question Answering": 2.0,
+      "Story Generation": 2.0,
+      "Conversational Ability": 2.0,
+      "Robustness": 2.0,
+      "Performance": 8.0,
+      "Fluency": 3.6,
+      "Repetition Analysis": 5.0
+    },
+    "model_b": {
+      "Instruction Following": 5.8,
+      "Question Answering": 5.45,
+      "Story Generation": 8.8,
+      "Conversational Ability": 4.0,
+      "Robustness": 4.75,
+      "Performance": 8.5,
+      "Fluency": 7.46,
+      "Repetition Analysis": 8.0
+    }
+  },
+  "comparison": [
+    {
+      "category": "Instruction Following",
+      "prompt": "What is gravity?",
+      "model_a_output": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "gravity is a type of gravity that is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of the object . It is used to measure the length of",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Explain machine learning.",
+      "model_a_output": "- - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "Machine learning is a way of learning from a variety of different sources . It is a way of learning from a variety of sources , such as the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine learning , the use of machine",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "What is Python?",
+      "model_a_output": "- - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+      "model_b_output": "Python is a type of language used for language that is used for language process ing . It is used for language process ing , such as language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language process ing , language",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Who are you?",
+      "model_a_output": "- - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+      "model_b_output": "I am a person who is a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Explain photosynthesis.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "Photo sy n the sis is a type of chemical reaction that is used to make a variety of molecules . It is used to make a variety of molecules , such as the hy dro gen atom s , and the hy dro gen atom s . It is used to make a variety of molecules , such as the hy dro gen atom s , and the hy dro gen atom s . It is used to make",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "What is a neural network?",
+      "model_a_output": "- - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , ,",
+      "model_b_output": "A neur al network is a neur al network that uses a variety of neur al networks to create a network . It is used to create a network that uses a variety of neur al networks . It is used to create a network that uses a variety of neur al networks . It is used to create a network that uses a variety of neur al networks . It is used to create a network that uses a",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Write a short poem.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "Once upon a time , there was a little girl named Lily . She loved to play outside in the sunshine . One day , she saw a big , bright butterfly flying around . She wanted to catch it , but it was too fast . Lily ' s mom saw her and said , \" Lily , you can ' t catch the butterfly . It ' s too fast and too fast . You have to be",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Write a short story about a dragon.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "The dragon was very friendly and he liked to play with the children . One day , the dragon was feeling very sad . He was so sad that he couldn ' t play with the children . He was so sad that he couldn ' t play with them anymore . The children saw how sad the dragon was and they wanted to help . They gave the dragon a big hug and said , \" Don ' t",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Summarize the importance of clean water.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "Clean water is a great way to reduce the amount of water in the form of water in the form of water . It helps to reduce the amount of water in the form of water , making it a great source of water .",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Instruction Following",
+      "prompt": "Explain the difference between AI and ML.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "A I is a type of A I that is used to describe a particular type of A I . It is used to describe a particular type of A I . It is used to describe a particular type of A I . It is used to describe a particular type of A I . It is used to describe a particular type of A I . It is used to describe a particular type of A I .",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is the capital of France?",
+      "model_a_output": "- - - - - - - - - - - - - - - \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"",
+      "model_b_output": "The capital of France is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France . It is the capital of France .",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "Who wrote Romeo and Juliet?",
+      "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , ,",
+      "model_b_output": "Romeo and Juliet are both of the best writers in the world . They are both very good and have a good relationship . They are both very good and have a good relationship .",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is H2O?",
+      "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , ,",
+      "model_b_output": "H 2 O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O O",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "How many continents are there?",
+      "model_a_output": "- - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , ,",
+      "model_b_output": "The most common ly known ge o graph ic features include the ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph ic , ge o graph",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is the largest planet?",
+      "model_a_output": "- - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , ,",
+      "model_b_output": "The largest planet is the Moon , which is the largest planet in the world . It is the largest planet in the world , with a total of 2 . 5 million years .",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "Who painted the Mona Lisa?",
+      "model_a_output": "- - - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , ,",
+      "model_b_output": "Mona Lisa is a beautiful painting of a beautiful painting . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of a rainbow . It is a beautiful painting of",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is the speed of light?",
+      "model_a_output": "- - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "The speed of light is the speed of light s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What boils at 100 degrees?",
+      "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , ,",
+      "model_b_output": "1 .",
+      "score_a": 2,
+      "score_b": 2,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "Who discovered gravity?",
+      "model_a_output": "- and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and . And , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+      "model_b_output": "The most famous figure in the world was a man who had a long history of gravity . He was a man who was a man who was very wise . He was always looking for ways to solve problems . One day , he decided to take a walk in the park . As he walked , he saw a big tree with a hole in it . He was curious and wanted to see what was inside .",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is the powerhouse of the cell?",
+      "model_a_output": "- - - - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g",
+      "model_b_output": "The power house of the cell is a powerful tool that can be used to build a cell . It can be used to build a cell , which can be used to build a cell .",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is the smallest prime number?",
+      "model_a_output": "- - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "The smallest pr ime number is the smallest pr ime number .",
+      "score_a": 2,
+      "score_b": 5,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "How many colors in a rainbow?",
+      "model_a_output": "- - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , ,",
+      "model_b_output": "The colors of the rainbow are bright and beautiful . They are colorful and beautiful . They are colorful and beautiful . They are happy and curious . They want to see what is inside . They go to the edge of the rainbow and look inside . They see many things . They see a big box with a lock on it . They wonder what is inside . They try to open the lock , but it is",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is DNA?",
+      "model_a_output": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "D N A",
+      "score_a": 2,
+      "score_b": 2,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "Who was Albert Einstein?",
+      "model_a_output": "- - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "Albert E in ste in is the first person to be named in the world . He was the first person to be named in the world . He was a member of the French Revolution ary Guards . He was a member of the French Revolution ary Guards . He was a member of the French Revolution ary Guards . He was a member of the French Revolution ary Guards . He was a member of the French Revolution",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is the largest ocean?",
+      "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , ,",
+      "model_b_output": "The largest ocean is the largest ocean .",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What currency does Japan use?",
+      "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , ,",
+      "model_b_output": "Japan uses a currency system that allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for a currency to be used for a currency . It allows for",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What is the symbol for Iron?",
+      "model_a_output": "- - - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , ,",
+      "model_b_output": "The symbol for Iron is a symbol for bronze . It is a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol of a symbol",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "How many legs does a spider have?",
+      "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , ,",
+      "model_b_output": "The spider has a long , long , long , long , long , long , long , long , long , long , long , long , long , long , long , short , short , short , short , short , short , short , short .",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "What year did WW2 end?",
+      "model_a_output": "- - - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , ,",
+      "model_b_output": "WW 2 end .",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Question Answering",
+      "prompt": "Who is the CEO of Tesla?",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "T es la is the CE O of T es la .",
+      "score_a": 2,
+      "score_b": 6,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Story Generation",
+      "prompt": "Write a short story about a dragon.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "The dragon was very friendly and he liked to play with the children . One day , the dragon was feeling very sad . He was so sad that he couldn ' t play with the children . He was so sad that he couldn ' t play with them anymore . The children saw how sad the dragon was and they wanted to help . They gave the dragon a big hug and said , \" Don ' t",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Story Generation",
+      "prompt": "Write a space adventure.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "Once upon a time , there was a little girl named Lily . She loved to play outside in the sunshine . One day , she saw a big , bright red ball in the sky . She wanted to play with it , but it was too high up . Lily asked her mom for help . Her mom said , \" Let ' s go get a ladder to reach the ball .\" Lily was happy and they",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Story Generation",
+      "prompt": "Write a story about a time traveler.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "Once upon a time , there was a little girl named Lily . She loved to play outside in the sunshine . One day , she saw a big , bright red ball in the sky . She wanted to play with it , but it was too high up . Lily asked her mom for help . Her mom said , \" Let ' s go get a ladder to get a ladder .\" Lily was excited and they",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Story Generation",
+      "prompt": "Describe a lost city.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "A lost city is a city with a population of over 2 , 000 people . It is located in the city of S an Francis co . It is located in the city of S an Francis co . It is located in the city of S an Francis co . It is located in the city of S an Francis co . It is located in the city of S an Francis co . It is located in",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Story Generation",
+      "prompt": "Write a story about a friendly robot.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "The robot was very friendly and always helped the children . One day , the robot was feeling very sad . It was so lonely that it wanted to find a friend . It looked around and saw a little girl . The robot was so happy that it decided to give the robot a big hug . The robot was so happy that it started to dance around . The robot was so happy that it started to dance",
+      "score_a": 2,
+      "score_b": 10,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Conversational Ability",
+      "prompt": "Hello",
+      "model_a_output": "- - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi , Hi ,",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Conversational Ability",
+      "prompt": "Who are you?",
+      "model_a_output": "- - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+      "model_b_output": "I am a person who is a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good friend . I am a good",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Conversational Ability",
+      "prompt": "What can you help me with?",
+      "model_a_output": "- - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else . I can help you with something else .",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Conversational Ability",
+      "prompt": "Explain AI simply.",
+      "model_a_output": "- - - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "A I is a type of machine that uses a variety of techniques to make decisions . It uses a variety of techniques such as a machine learning , a machine learning , and a machine learning . It uses a variety of techniques such as a machine learning , a machine learning , and a machine learning . It uses a variety of techniques such as a machine learning , a machine learning , and a machine learning machine",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Robustness",
+      "prompt": "Wht is gravty?",
+      "model_a_output": "- - - - - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "W ht is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra v ty is gra",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Robustness",
+      "prompt": "explainnn machine learnin",
+      "model_a_output": "- - - - - - - - - - - - - - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+      "model_b_output": "The machine learn in a variety of ways , such as the use of a machine , to use a machine to make a difference . It is a machine that uses a variety of techniques and techniques to make a difference . It is a machine that uses a variety of techniques and techniques to make a difference . It is a machine that uses a variety of techniques and techniques to make a difference . It is a",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Robustness",
+      "prompt": "tell me about th...",
+      "model_a_output": "- - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ,",
+      "model_b_output": "th ...",
+      "score_a": 2,
+      "score_b": 4,
+      "winner": "Model B (Instruction Tuned)"
+    },
+    {
+      "category": "Robustness",
+      "prompt": "who ar yoo?",
+      "model_a_output": "- - - - - - - - - - - - - g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g , , , , , , , , , , , , , , , , , , , , , ,",
+      "model_b_output": "The main difference between the two is that the two are the same .",
+      "score_a": 2,
+      "score_b": 7,
+      "winner": "Model B (Instruction Tuned)"
+    }
+  ]
+}

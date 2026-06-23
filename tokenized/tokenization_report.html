@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radiverse Tokenization Audit Report</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #8a2be2;
+            --secondary: #00d2ff;
+            --bg: #0b0c10;
+            --surface: rgba(255, 255, 255, 0.05);
+            --surface-hover: rgba(255, 255, 255, 0.1);
+            --text-main: #ffffff;
+            --text-muted: #94a3b8;
+            --success: #10b981;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top left, #1a1025, var(--bg));
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 1100px;
+            width: 90%;
+            padding: 3rem 0;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin: 0;
+            background: linear-gradient(to right, var(--secondary), var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+        }
+
+        p.subtitle {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-top: 1rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        .summary-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .summary-card {
+            background: var(--surface);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .summary-card:hover {
+            transform: translateY(-5px);
+            background: var(--surface-hover);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .summary-card h3 {
+            margin: 0 0 0.5rem 0;
+            color: var(--text-muted);
+            font-weight: 400;
+            font-size: 1rem;
+        }
+
+        .summary-card .value {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--secondary);
+            margin: 0;
+        }
+
+        .summary-card.total .value {
+            color: var(--primary);
+        }
+
+        .dataset-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .dataset-card {
+            background: var(--surface);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 2.5rem;
+            backdrop-filter: blur(10px);
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dataset-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 4px; height: 100%;
+            background: linear-gradient(to bottom, var(--secondary), var(--primary));
+            opacity: 0.5;
+            transition: opacity 0.3s ease;
+        }
+
+        .dataset-card:hover {
+            transform: scale(1.02);
+            border-color: rgba(255,255,255,0.1);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .dataset-card:hover::before {
+            opacity: 1;
+        }
+
+        .dataset-info h2 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.8rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+
+        .stats {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.25rem;
+        }
+
+        .stat-value {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .dataset-sample {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .sample-label {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-bottom: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .sample-text {
+            font-family: monospace;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #d1d5db;
+            margin: 0;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .dataset-card {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Tokenization Audit Report</h1>
+            <p class="subtitle">Complete diagnostics and verification for the Radiverse tokenizer. All datasets have been successfully processed and verified for integrity.</p>
+        </header>
+
+        <div class="summary-cards">
+            <div class="summary-card total">
+                <h3>Grand Total Tokens</h3>
+                <p class="value">9.84B</p>
+            </div>
+            <div class="summary-card">
+                <h3>Vocab Size</h3>
+                <p class="value">32,000</p>
+            </div>
+            <div class="summary-card">
+                <h3>Data Type</h3>
+                <p class="value">uint32</p>
+            </div>
+        </div>
+
+        <div class="dataset-grid">
+            
+            <!-- OpenWebText -->
+            <div class="dataset-card">
+                <div class="dataset-info">
+                    <h2>OpenWebText</h2>
+                    <span class="badge">● Successfully Tokenized</span>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-label">File Size</span>
+                            <span class="stat-value">37.07 GB</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Total Tokens</span>
+                            <span class="stat-value">9,269,583,972</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dataset-sample">
+                    <span class="sample-label">Decode Verification Sample</span>
+                    <p class="sample-text">"Port - au - Prince , H ait i C N N -- Earthquake victims , wr ith ing in pain and grasping at life , watched doctors and nurses walk away..."</p>
+                </div>
+            </div>
+
+            <!-- TinyStories -->
+            <div class="dataset-card">
+                <div class="dataset-info">
+                    <h2>TinyStories</h2>
+                    <span class="badge">● Successfully Tokenized</span>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-label">File Size</span>
+                            <span class="stat-value">1.77 GB</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Total Tokens</span>
+                            <span class="stat-value">444,347,122</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dataset-sample">
+                    <span class="sample-label">Decode Verification Sample</span>
+                    <p class="sample-text">"Tim and Mia like to play in the park . They see a big club on the ground . It is brown and long and heavy ."</p>
+                </div>
+            </div>
+
+            <!-- WikiText -->
+            <div class="dataset-card">
+                <div class="dataset-info">
+                    <h2>WikiText</h2>
+                    <span class="badge">● Successfully Tokenized</span>
+                    
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-label">File Size</span>
+                            <span class="stat-value">495 MB</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Total Tokens</span>
+                            <span class="stat-value">123,787,872</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="dataset-sample">
+                    <span class="sample-label">Decode Verification Sample</span>
+                    <p class="sample-text">"Sen j no Val ky ria 3 Un recorded Ch ron icles Jap ane se 3 , lit . Val ky ria of the Bat tle field 3"</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Add a slight cascade animation delay to the cards
+        document.querySelectorAll('.dataset-card').forEach((card, index) => {
+            card.style.animation = `fadeIn 0.5s ease-out ${0.2 + (index * 0.1)}s both`;
+        });
+        document.querySelectorAll('.summary-card').forEach((card, index) => {
+            card.style.animation = `fadeIn 0.5s ease-out ${0.1 + (index * 0.1)}s both`;
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# RadiverseGPT V2 Generation Config
+
+TEMPERATURE = 0.8
+TOP_K = 50
+TOP_P = 0.95
+REPETITION_PENALTY = 1.15
+MAX_NEW_TOKENS = 150
